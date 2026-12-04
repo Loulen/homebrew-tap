@@ -1,25 +1,25 @@
 class Pdo < Formula
   desc "Prompt-Driven Orchestrator — a local daemon that runs and supervises agentic coding pipelines"
   homepage "https://github.com/Loulen/prompt-driven-orchestrator"
-  version "2.117.0"
+  version "2.116.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.117.0/pdo-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "7270fb08772d6e746a6be53f4c8240631f4bffc75e716cf5bda1a22d6383ddc7"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.116.0/pdo-daemon-aarch64-apple-darwin.tar.xz"
+      sha256 "6b211694ec3cc64397b51980c52f4e3a2355fa3448834182ccf142c4339f91b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.117.0/pdo-daemon-x86_64-apple-darwin.tar.xz"
-      sha256 "df2506a94ba5c62b8a0cd171c83f9ed620b2df5c889cffdcc6babaea28c5c8b9"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.116.0/pdo-daemon-x86_64-apple-darwin.tar.xz"
+      sha256 "b0f87627dc82729ee49ff538844d63c5102a521122e81ac4d51d71e2a69ec729"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.117.0/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1f1086c6cb3bfd02864f9a8ef537c6b9d97baf416e4bfa021c426809d46f907e"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.116.0/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ea56268124dbb87dc30460c6b7124779cad48ea947b2e8c9f9e39a062115c8f8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.117.0/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f71bd5aef962e0a91eb1119238de5796e3eca63ee0f0e406f64c600ebe03b95a"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.116.0/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "31f2df86c9ec26ae3ebbd7341a236d3f535c381a06d3fd5e91032d8ede2fb9c9"
     end
   end
   license "Apache-2.0"

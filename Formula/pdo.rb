@@ -1,25 +1,19 @@
 class Pdo < Formula
   desc "Prompt-Driven Orchestrator — a local daemon that runs and supervises agentic coding pipelines"
   homepage "https://github.com/Loulen/prompt-driven-orchestrator"
-  version "2.140.1"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.140.1/pdo-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "9035bf0045071bc9841dc42803f2354008ae695b211c6f54be5802d400d8cd7e"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.140.1/pdo-daemon-x86_64-apple-darwin.tar.xz"
-      sha256 "c760d41774beed244e88916330a8ba9c6208ba25ccf48510dba295d0e528870e"
-    end
+  version "2.141.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-aarch64-apple-darwin.tar.xz"
+    sha256 "cf088a93690c6e80571e4e71b2fde1c0424b96996fc54f5b06433d616ace7d98"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.140.1/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7a1ae93eddb8f46b68fdb7ee1615b44e5c0390c33c6ba4c1e9f8b520f3a1d7a7"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "25fe90c2b59951ce4c3858ffab510c1a8aaa4c4eb012c712bbc12c2f52c4d6df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.140.1/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "74dba219294c3012c64088c294c2fa9aa432abfa92f237a1a1499bb8b58f8d68"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f95c25faf9dc6c7f03f1522bd08b2df749794c9a68b0a2670dec100fb351dbd1"
     end
   end
   license "Apache-2.0"
@@ -27,7 +21,6 @@ class Pdo < Formula
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
@@ -48,9 +41,6 @@ class Pdo < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "pdo"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "pdo"
     end
     if OS.linux? && Hardware::CPU.arm?

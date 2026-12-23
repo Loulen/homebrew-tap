@@ -1,19 +1,19 @@
 class Pdo < Formula
   desc "Prompt-Driven Orchestrator — a local daemon that runs and supervises agentic coding pipelines"
   homepage "https://github.com/Loulen/prompt-driven-orchestrator"
-  version "2.141.0"
+  version "2.141.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-aarch64-apple-darwin.tar.xz"
-    sha256 "cf088a93690c6e80571e4e71b2fde1c0424b96996fc54f5b06433d616ace7d98"
+    url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.1/pdo-daemon-aarch64-apple-darwin.tar.xz"
+    sha256 "7efa404e6eff1cc107f530c23623225d3b0883dd606ea19c46380f2fe83654ef"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "25fe90c2b59951ce4c3858ffab510c1a8aaa4c4eb012c712bbc12c2f52c4d6df"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.1/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "08fd1e15429cbe9d18543a13b420accbc8bd3677c69dc2b8e9fd7027f847f7bd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.0/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f95c25faf9dc6c7f03f1522bd08b2df749794c9a68b0a2670dec100fb351dbd1"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.141.1/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "11b3b8c2937f4ea8c16906144bd4145318850bb2b11fd1337c1ca65427318a1d"
     end
   end
   license "Apache-2.0"

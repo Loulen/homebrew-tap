@@ -9,14 +9,14 @@ class Pdo < Formula
     end
   end
   if OS.linux?
-    version "2.142.0"
+    version "2.142.1"
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.142.0/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "380a411c9a6805dbd6f97cfc3d1c0d72b67317c9e76718c19adcf911771a655d"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.142.1/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e41a3e8fa93708c7129e80d6f8c290588d24b3909d021519a3f32ffa083732b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.142.0/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "09200455d9dfb200703495c85b82988ecb1dd8c0a611683e95da86817bc63844"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.142.1/pdo-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a23327ccef55236d6df2361056885c05c40b0612ad1cc152bf7b9a8c49285e0d"
     end
   end
   license "Apache-2.0"

@@ -1,15 +1,14 @@
 class Pdo < Formula
   desc "Prompt-Driven Orchestrator — a local daemon that runs and supervises agentic coding pipelines"
   homepage "https://github.com/Loulen/prompt-driven-orchestrator"
+  version "2.148.6"
   if OS.mac?
-    version "2.148.5"
     if Hardware::CPU.arm?
-      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.148.5/pdo-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "fae1aab50374b54587c4f54baf72e2dee799173d73a612c35f61df2d947cb936"
+      url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.148.6/pdo-daemon-aarch64-apple-darwin.tar.xz"
+      sha256 "ec0cf64e473ec477d10ac7ed7adc513bf2bfb31301d500485a24555474365212"
     end
   end
   if OS.linux?
-    version "2.148.6"
     if Hardware::CPU.arm?
       url "https://github.com/Loulen/prompt-driven-orchestrator/releases/download/v2.148.6/pdo-daemon-aarch64-unknown-linux-gnu.tar.xz"
       sha256 "980cc7a708b57bc513978af97d489c0df227cf66d768c0ead656cd6bd5a1c998"
